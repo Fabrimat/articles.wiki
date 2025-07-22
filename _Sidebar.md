@@ -2,4 +2,6 @@
 - Test
 
 
-![](https://github.com/ShapescapeMC/Educator-Tools/raw/main/assets/educator_tools_logo.png)
+<p align="center">
+  <img src="assets/educator_tools_logo.png" alt="Educator Tools Logo" width="150"/>
+</p>
